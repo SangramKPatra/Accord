@@ -1,0 +1,51 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+.aws/
+.codex/
+*.pem
+*.key
+*.p12
+.pgpass
+supabase/.temp/
+supabase/.branches/
+
+# Python and local databases
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+htmlcov/
+*.egg-info/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*-wal
+*.sqlite*-shm
+
+# Frontend builds and test output
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+.vercel/
+playwright-report/
+test-results/
+
+# Local tools
+*.log
+.DS_Store
+.idea/
+.vscode/
+.agents
+DEV1_PLAN.md
+skills-lock.json
